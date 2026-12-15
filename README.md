@@ -92,17 +92,17 @@ flowchart LR
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Trợ lý tư vấn buổi tối", "B · Harbor Docs" hoặc "C · tên sản phẩm của bạn" -->
-- Link Google Sheet (quyền xem): <!-- Điền: link ở chế độ ai có link cũng xem được; làm bằng Excel thì ghi "Không dùng Google Sheets" -->
+- Họ và tên: Vương Quang Thắng
+- Mã học viên: 2A202603855
+- Lớp: AI20K K5 · Track 1
+- Bài đã chọn: A · Trợ lý tư vấn buổi tối
+- Link Google Sheet (quyền xem): Không dùng Google Sheets
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
-- Dòng 1 · Ai trả tiền, trả theo cái gì: <!-- Điền -->
-- Dòng 2 · Mỗi đơn vị có lãi không: <!-- Điền: con số chứng minh -->
-- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: <!-- Điền -->
+- Dòng 1 · Ai trả tiền, trả theo cái gì: Chủ trung tâm tiếng Anh trả từ túi nhân sự, 5.500đ cho mỗi hội thoại trợ lý trả lời xong mà không cần người, khoảng 11,55 triệu/tháng so với 18 triệu lương ca tối.
+- Dòng 2 · Mỗi đơn vị có lãi không: Có: mỗi hội thoại hoàn thành tốn 1.821đ, bán 5.500đ, biên lãi gộp 66,9%, và giữ được trên 60% chừng nào trợ lý còn tự làm xong ít nhất 57,9% số cuộc (hiện 70%).
+- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: Kế hoạch là người sáng lập bán trực tiếp cho 8 trung tâm trong 90 ngày, với chi phí dự kiến 25 triệu/khách so với ngân sách CAC 92,7 triệu; các điều khoản về nguồn giá, miễn phí cuộc sai và quyền tự tắt cần được xác nhận trước khi bán.
 
 | Phần | Ở đâu |
 |---|---|
@@ -115,9 +115,9 @@ flowchart LR
 
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
-- Người đọc: <!-- Điền: tên hoặc "bạn cùng lớp" -->
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: <!-- Điền: Có / Không -->
+- Người đọc: Thiên
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Có
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
-| <!-- Điền --> | |
+| Chi phí 3,82 triệu là chi phí bên cung cấp hay tổng tiền trung tâm phải trả, gồm cả 900 ca chuyển người? | Tách rõ chi phí phục vụ bên cung cấp (3,82 triệu) và tổng chi phí dự kiến của trung tâm (16,95 triệu, gồm 5,4 triệu xử lý ca chuyển). |
